@@ -3,13 +3,13 @@ pipeline {
     stages {
         stage ("Build") {
             steps {
-                sh 'docker build -t 9502651497/multibranch:bus .'
+                sh 'docker build -t 9502651497/multibranch:bus1 .'
             }
         }
         
         stage ("Deploy") {
             steps {
-                sh 'docker run -itd --name bus -p 2222:80 9502651497/multibranch:bus'
+                sh 'docker run -itd --name bus1 -p 3333:80 9502651497/multibranch:bus1'
             }
         }
     }
