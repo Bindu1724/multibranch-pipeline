@@ -8,7 +8,7 @@ pipeline {
         }
         stage ("Deploy") {
             steps {
-                sh 'docker run -itd --name bank1 -p 2222:80 9502651497/multibranch:bank1'
+                sh 'docker run -itd --name bank1 -p 5555:80 9502651497/multibranch:bank1'
             }
         }
     }
