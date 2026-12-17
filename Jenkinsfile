@@ -9,7 +9,7 @@ pipeline {
         
         stage ("Deploy") {
             steps {
-                sh 'docker run -itd --name bus1 -p 3333:80 9502651497/multibranch:bus1'
+                sh 'docker run -itd --name bus1 -p 6666:80 9502651497/multibranch:bus1'
             }
         }
     }
